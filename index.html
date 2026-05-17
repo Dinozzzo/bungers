@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Bungers — Canggu's burger spot since 2019." />
+    <title>Bungers</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <!-- ============================================================
+         HEADER
+         ============================================================ -->
+    <header class="header">
+      <nav class="header__group header__group--left" aria-label="Primary">
+        <a class="header__link" href="#about">About Us</a>
+        <a class="header__link" href="#menu">Menu</a>
+        <a class="header__link" href="#location">Location</a>
+      </nav>
+
+      <a class="header__logo" href="#top" aria-label="Bungers — Home">
+        <img src="./images/redlogo.png" alt="Bungers" />
+      </a>
+
+      <div class="header__group header__group--right">
+        <a class="header__link" href="#contact">Contact</a>
+        <a class="btn btn--red" href="#order">Order Now</a>
+        <button
+          class="header__burger"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- ============================================================
+         MOBILE MENU
+         ============================================================ -->
+    <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile" hidden>
+      <a class="mobile-menu__link" href="#about">About Us</a>
+      <a class="mobile-menu__link" href="#menu">Menu</a>
+      <a class="mobile-menu__link" href="#location">Location</a>
+      <a class="mobile-menu__link" href="#contact">Contact</a>
+    </nav>
+
+    <main id="top">
+      <!-- ============================================================
+           HERO (pinned scroll sequence)
+           ============================================================ -->
+      <div class="hero-pin">
+      <section class="hero" aria-label="Bungers">
+        <div class="hero__marquees" aria-hidden="true">
+          <div class="marquee marquee--left marquee--red">
+            <div class="marquee__track">
+              <span>Straight Outta The Grill</span>
+              <span>Straight Outta The Grill</span>
+              <span>Straight Outta The Grill</span>
+              <span>Straight Outta The Grill</span>
+              <span>Straight Outta The Grill</span>
+              <span>Straight Outta The Grill</span>
+            </div>
+          </div>
+
+          <div class="marquee marquee--right marquee--outline">
+            <div class="marquee__track">
+              <span>Damn Good, Highly Addictive</span>
+              <span>Damn Good, Highly Addictive</span>
+              <span>Damn Good, Highly Addictive</span>
+              <span>Damn Good, Highly Addictive</span>
+              <span>Damn Good, Highly Addictive</span>
+              <span>Damn Good, Highly Addictive</span>
+            </div>
+          </div>
+
+          <div class="marquee marquee--left marquee--red">
+            <div class="marquee__track">
+              <span>Straight Outta The Grill</span>
+              <span>Straight Outta The Grill</span>
+              <span>Straight Outta The Grill</span>
+              <span>Straight Outta The Grill</span>
+              <span>Straight Outta The Grill</span>
+              <span>Straight Outta The Grill</span>
+            </div>
+          </div>
+
+          <div class="marquee marquee--right marquee--outline">
+            <div class="marquee__track">
+              <span>Damn Good, Highly Addictive</span>
+              <span>Damn Good, Highly Addictive</span>
+              <span>Damn Good, Highly Addictive</span>
+              <span>Damn Good, Highly Addictive</span>
+              <span>Damn Good, Highly Addictive</span>
+              <span>Damn Good, Highly Addictive</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__image">
+          <img src="./images/hero.png" alt="A Bungers signature burger" />
+        </div>
+
+        <p class="hero__tagline" aria-hidden="true">
+          S<span class="hero__tagline__kern">i</span>x Buns,<br />No Compromises.
+        </p>
+
+        <p class="hero__credit" aria-hidden="true">
+          Giving love since 2019
+        </p>
+      </section>
+      </div>
+
+      <!-- ============================================================
+           ABOUT — "What is Bungers?" + horizontal gallery pin
+           ============================================================ -->
+      <section class="about" id="about">
+        <div class="about__intro">
+          <h2 class="about__title">What is Bungers?</h2>
+          <div class="about__text">
+            <p>
+              We are BUNGERS, our burger spot was created for people who
+              want more than just another fast-food meal. Our concept is
+              built around quality products, carefully prepared recipes,
+              and the pleasure of sharing good food together.
+            </p>
+            <p>
+              We built a place where every burger is made your way. Pick
+              the bun, choose the filling, enjoy the result. Simple.
+            </p>
+          </div>
+        </div>
+
+        <div class="gallery">
+          <div class="gallery__track" aria-hidden="true">
+            <div class="gallery__slot"><span>Image 01</span></div>
+            <div class="gallery__slot"><span>Image 02</span></div>
+            <div class="gallery__slot"><span>Image 03</span></div>
+            <div class="gallery__slot"><span>Image 04</span></div>
+            <div class="gallery__slot"><span>Image 05</span></div>
+            <div class="gallery__slot"><span>Image 06</span></div>
+            <div class="gallery__slot"><span>Image 07</span></div>
+            <!-- duplicate set for seamless loop -->
+            <div class="gallery__slot" aria-hidden="true"><span>Image 01</span></div>
+            <div class="gallery__slot" aria-hidden="true"><span>Image 02</span></div>
+            <div class="gallery__slot" aria-hidden="true"><span>Image 03</span></div>
+            <div class="gallery__slot" aria-hidden="true"><span>Image 04</span></div>
+            <div class="gallery__slot" aria-hidden="true"><span>Image 05</span></div>
+            <div class="gallery__slot" aria-hidden="true"><span>Image 06</span></div>
+            <div class="gallery__slot" aria-hidden="true"><span>Image 07</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================================================
+           OUR MENU — preview gallery + CTA
+           ============================================================ -->
+      <section class="menu-preview" id="menu">
+        <h2 class="menu-preview__title">Our Menu</h2>
+
+        <div class="menu-preview__gallery">
+          <div class="menu-preview__slot"><span>Image 01</span></div>
+          <div class="menu-preview__slot"><span>Image 02</span></div>
+          <div class="menu-preview__slot"><span>Image 03</span></div>
+        </div>
+
+        <div class="menu-preview__cta">
+          <a class="btn btn--red btn--lg" href="#full-menu">Check Our Menu</a>
+        </div>
+      </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" defer></script>
+    <script src="./script.js" defer></script>
+  </body>
+</html>
